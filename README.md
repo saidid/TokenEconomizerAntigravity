@@ -38,7 +38,7 @@ Once installed and enabled, you can invoke these skills in chat or via slash com
 Install from a local directory or a public GitHub repository:
 
 ```bash
-agy plugin install https://github.com/<owner>/<repo>
+agy plugin install https://github.com/saidid/TokenEconomizerAntigravity
 ```
 
 Or validate locally before installing:
